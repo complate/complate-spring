@@ -10,3 +10,7 @@ updates:
       - dependency-name: "org.springframework:spring-framework-bom"
       # Ignore all Servlet API updates because it is aligned to Spring Boot
       - dependency-name: "jakarta.servlet:jakarta.servlet-api"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
